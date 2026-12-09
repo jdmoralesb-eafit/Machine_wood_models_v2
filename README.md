@@ -14,7 +14,7 @@ usando las ocurrencias geográficas de cada especie para asignar el bioma.
 ## Orden de ejecución
 1. `02_unificar_ocurrencias.py` (necesita `Machine_wood_models/retrieve_biome`, que no está en este repo; su resultado ya está en `Data_ocurrencias/ocurrencias_unificadas.csv`)
 2. `03_asignar_biomas.py`, `04_...`, `05_...`, `06_...`, `07_...`
-3. `python Modelos_T1_V4/Machine_models.py {characteristics|characters_plus636} {60|80}`
+3. `python Modelos_T1_V4/Machine_models.py {characteristics|characters} {60|80}`
 4. `python Modelos_T1_V4/use_trained_models.py` para predecir con cualquier modelo (por defecto el mejor); todos entregan la certeza de la predicción. Las probabilidades de SVM, Random Forest y Gradient Boosting están calibradas con `calibrar_modelos.py` (el resultado ya está incluido).
 
 ## Modelos V4
