@@ -26,7 +26,7 @@ def load_data(kind, threshold):
     if kind == "characteristics":
         path = os.path.join(DATA_DIR, f"caracteristicas_InsideWood_Limpio_con_bioma_{threshold}.csv")
         df = pd.read_csv(path, encoding="utf-8")
-    else:  # characters / characters_plus636
+    else:  # characters / characters
         path = os.path.join(DATA_DIR, f"caracteres_WoodAnatomy_con_bioma_{threshold}.csv")
         df = pd.read_csv(path, encoding="latin-1")
     df.columns = [c.strip() for c in df.columns]

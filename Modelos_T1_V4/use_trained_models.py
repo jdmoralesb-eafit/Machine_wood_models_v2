@@ -21,7 +21,7 @@ import v4_estimators  # noqa: F401,E402
 
 MODELOS = ["SVM", "Random_Forest", "Gradient_Boosting", "KNN"]
 CALIBRADOS = {"SVM", "Random_Forest", "Gradient_Boosting"}
-TIPOS = {"Characteristics (InsideWood)": "characteristics", "Characters (WoodAnatomy + 636)": "characters_plus636"}
+TIPOS = {"Characteristics (InsideWood)": "characteristics", "Characters (WoodAnatomy + 636)": "characters"}
 UMBRALES = [60, 80]
 
 

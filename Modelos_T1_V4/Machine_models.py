@@ -10,7 +10,7 @@ Cambios respecto a V3:
     (T1.3 tiene muy pocas muestras para evaluarse con fiabilidad). Se reporta aparte.
   * Linea base: la configuracion de V3 (parametros por defecto, sin pesos) bajo la misma validacion por especie.
 
-Uso: python3 Machine_models.py {characteristics|characters_plus636} {60|80}
+Uso: python3 Machine_models.py {characteristics|characters} {60|80}
 """
 import os
 import sys
@@ -86,7 +86,7 @@ def build_dataset(kind, threshold):
         gcol = "sp"
     df = df.dropna(subset=["bioma_final"])
     df = df[df["bioma_final"].str.strip() != ""]
-    if kind == "characters_plus636":
+    if kind == "characters":
         n_new = len(df)
         orig = pd.read_csv(v3.ORIG_TROPICAL, encoding="utf-8")
         orig.columns = [c.strip() for c in orig.columns]
@@ -190,7 +190,7 @@ def run(kind, threshold):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("kind", choices=["characteristics", "characters_plus636"])
+    p.add_argument("kind", choices=["characteristics", "characters"])
     p.add_argument("threshold", type=int, choices=[60, 80])
     a = p.parse_args()
     run(a.kind, a.threshold)

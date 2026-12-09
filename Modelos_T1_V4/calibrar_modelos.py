@@ -25,7 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import Machine_models as M  # noqa: E402
 
-TIPOS = ["characteristics", "characters_plus636"]
+TIPOS = ["characteristics", "characters"]
 MODELOS_A_CALIBRAR = ["SVM", "Random_Forest", "Gradient_Boosting"]
 
 
